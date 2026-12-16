@@ -1,4 +1,3 @@
-
 name: Build Jarvis APK
 
 on:
@@ -20,6 +19,9 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+
+      - name: Setup Gradle Cache
+        uses: gradle/actions/setup-gradle@v4
 
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
